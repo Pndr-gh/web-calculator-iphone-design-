@@ -1,0 +1,85 @@
+html{
+    font-family: Roboto;
+    background-color: black;
+}
+.div-main{
+    background-color: rgb(0, 5, 17);
+    width: 420px;
+    height: 800px;
+    margin-left: 620px;
+    margin-top: 30px;
+}
+.div-2{
+    height: 110px; 
+    
+}
+.upper-div{
+    background-color: darkgoldenrod;
+    height: 18px;
+}
+.non-showing-div{
+    height: 35px;
+}
+.showing-div{
+    text-align: center;
+    position: relative;
+    font-size: 60px;
+    /* background-color: rgb(5, 23, 39); */
+    color: white;
+}
+.button-grid{
+    margin-top: 10px;
+    display: grid;
+    height: 550px;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 0px;
+    
+}
+.button-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    height: 90px;
+    width: 90px;
+    font-size: 35px;
+    border: none;
+    border-radius: 45px;
+    background-color: rgba(63, 63, 63, 0.813);
+    color: white;
+}
+button:hover{
+    opacity: 0.9;
+}
+button:active{
+    opacity: 0.7;
+}
+#button-left{
+    margin-left: 15px;
+}
+#button-right{
+    margin-right: 15px;
+    background-color: darkgoldenrod;
+    color: white;
+    font-size: 55px;
+}
+.button-ce{
+    background-color: rgba(215, 215, 215, 0.807);
+    color: black;
+}
+.button-C{
+    background-color: rgba(215, 215, 215, 0.807);
+    color: black;
+    padding-left: 0px;
+
+}
+.button-percent{
+    background-color: rgba(215, 215, 215, 0.807);
+    color: black;
+}
+.button-0{
+    width: 180px;
+    text-align: left;
+    padding-left: 36px;
+}
